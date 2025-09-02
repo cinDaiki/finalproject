@@ -4,10 +4,13 @@ namespace Database\Seeders;
 
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+<<<<<<< HEAD
 use App\Models\User;
 use App\Models\Category;
 use App\Models\Product;
 use Illuminate\Support\Str;
+=======
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
 
 class DatabaseSeeder extends Seeder
 {
@@ -18,6 +21,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
+<<<<<<< HEAD
         // Create Admin User
         User::create([
             'name' => 'Admin User',
@@ -150,5 +154,13 @@ class DatabaseSeeder extends Seeder
 
         // Create additional random users
         User::factory(10)->create();
+=======
+        // \App\Models\User::factory(10)->create();
+
+        // \App\Models\User::factory()->create([
+        //     'name' => 'Test User',
+        //     'email' => 'test@example.com',
+        // ]);
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
     }
 }

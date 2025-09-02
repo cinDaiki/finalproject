@@ -13,7 +13,10 @@
     },
     "require-dev": {
         "fakerphp/faker": "^1.9.1",
+<<<<<<< HEAD
         "laravel/breeze": "^1.19",
+=======
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
         "laravel/pint": "^1.0",
         "laravel/sail": "^1.0.1",
         "mockery/mockery": "^1.4.4",

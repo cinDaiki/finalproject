@@ -21,7 +21,10 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+<<<<<<< HEAD
         'is_admin',
+=======
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
     ];
 
     /**
@@ -41,6 +44,7 @@ class User extends Authenticatable
      */
     protected $casts = [
         'email_verified_at' => 'datetime',
+<<<<<<< HEAD
         'is_admin' => 'boolean',
     ];
 
@@ -67,4 +71,7 @@ class User extends Authenticatable
     {
         $this->update(['is_admin' => false]);
     }
+=======
+    ];
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
 }

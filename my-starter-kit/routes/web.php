@@ -1,21 +1,33 @@
 <?php
 
+<<<<<<< HEAD
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\UserController as AdminUserController;
 use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
+=======
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
 use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
 | Web Routes
 |--------------------------------------------------------------------------
+<<<<<<< HEAD
+=======
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
 */
 
 Route::get('/', function () {
     return view('welcome');
 });
+<<<<<<< HEAD
 
 // Normal User Dashboard
 Route::get('/dashboard', function () {
@@ -47,3 +59,5 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
 });
 
 require __DIR__.'/auth.php';
+=======
+>>>>>>> 77a52493f24dd05eac8256c40165f452f15a6f3f
